@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client List - FlexCoach Pro</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Header with Logo and Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="../img/FlexCoachLogo.png" alt="FlexCoach Pro Logo" class="logo-image">
+                <h1 class="logo-text">FlexCoach Pro</h1>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn" onclick="window.location.href='../index.html'">Home</button>
+                <button class="nav-btn" onclick="window.location.href='new-client.html'">Add Client</button>
+                <button class="nav-btn active">Client List</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="list-container">
+                <div class="list-header">
+                    <h2>Client List</h2>
+                    <p>Manage your fitness clients</p>
+                </div>
+
+                <!-- Search Box -->
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search by name, email, or phone..." class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+
+                <!-- Client Table -->
+                <div class="table-container">
+                    <table class="client-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Age</th>
+                                <th>Goal</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Client rows will be dynamically loaded from localStorage -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Empty State -->
+                <div id="emptyState" class="empty-state" style="display: none;">
+                    <div class="empty-state-icon">💪</div>
+                    <h3>No Clients Yet</h3>
+                    <p>Start by adding your first client to the system.</p>
+                    <button class="btn-primary" onclick="window.location.href='new-client.html'">
+                        ➕ Add Your First Client
+                    </button>
+                </div>
+
+                <!-- Add Client Button -->
+                <div class="table-footer">
+                    <button class="btn-primary" onclick="window.location.href='new-client.html'">
+                        ➕ Add New Client
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FlexCoach Pro. All rights reserved. | Empowering Fitness Professionals</p>
+        </div>
+    </footer>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>

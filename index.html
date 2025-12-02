@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlexCoach Pro - Fitness Client Management</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header with Logo and Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="img/FlexCoachLogo.png" alt="FlexCoach Pro Logo" class="logo-image">
+                <h1 class="logo-text">FlexCoach Pro</h1>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn active" onclick="showHome()">Home</button>
+                <button class="nav-btn" onclick="window.location.href='pages/new-client.html'">Add Client</button>
+                <button class="nav-btn" onclick="window.location.href='pages/client-list.html'">Client List</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="hero">
+                <h2>Welcome to FlexCoach Pro</h2>
+                <p>Your complete fitness client management solution</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary" onclick="window.location.href='pages/new-client.html'">
+                        <span class="btn-icon">➕</span>
+                        Add New Client
+                    </button>
+                    <button class="btn-secondary" onclick="window.location.href='pages/client-list.html'">
+                        <span class="btn-icon">👥</span>
+                        View All Clients
+                    </button>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Client Registration</h3>
+                    <p>Easily register new clients with comprehensive fitness profiles</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Client Management</h3>
+                    <p>Track and manage all your clients in one organized table</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Goal Tracking</h3>
+                    <p>Monitor fitness goals and membership progress</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FlexCoach Pro. All rights reserved. | Empowering Fitness Professionals</p>
+        </div>
+    </footer>
+
+    <script>
+        function showHome() {
+            // Simple function to handle home button (already on home page)
+            console.log('Already on home page');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Client - FlexCoach Pro</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Header with Logo and Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="../img/FlexCoachLogo.png" alt="FlexCoach Pro Logo" class="logo-image">
+                <h1 class="logo-text">FlexCoach Pro</h1>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn" onclick="window.location.href='../index.html'">Home</button>
+                <button class="nav-btn active">Add Client</button>
+                <button class="nav-btn" onclick="window.location.href='client-list.html'">Client List</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="form-container">
+                <h2>Add New Client</h2>
+                <p>Fill in the client information below</p>
+
+                <form class="client-form" id="clientForm">
+                    <!-- Full Name -->
+                    <div class="form-group">
+                        <label for="clientName">Full Name *</label>
+                        <input type="text" id="clientName" name="clientName" required placeholder="John Doe">
+                        <span class="error-message"></span>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="clientEmail">Email Address *</label>
+                        <input type="email" id="clientEmail" name="clientEmail" required placeholder="john.doe@example.com">
+                        <span class="error-message"></span>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="form-group">
+                        <label for="clientPhone">Phone Number *</label>
+                        <input type="tel" id="clientPhone" name="clientPhone" required placeholder="+1 (555) 123-4567">
+                        <span class="error-message"></span>
+                    </div>
+
+                    <!-- Age -->
+                    <div class="form-group">
+                        <label for="clientAge">Age *</label>
+                        <input type="number" id="clientAge" name="clientAge" min="1" max="120" required placeholder="25">
+                        <span class="error-message"></span>
+                    </div>
+
+                    <!-- Membership Start Date -->
+                    <div class="form-group">
+                        <label for="membershipStart">Membership Start Date *</label>
+                        <input type="date" id="membershipStart" name="membershipStart" required>
+                        <span class="error-message"></span>
+                    </div>
+
+                    <!-- Fitness Goal -->
+                    <div class="form-group">
+                        <label for="fitnessGoal">Fitness Goal *</label>
+                        <select id="fitnessGoal" name="fitnessGoal" required>
+                            <option value="">Select a fitness goal...</option>
+                            <option value="Weight Loss">Weight Loss</option>
+                            <option value="Muscle Gain">Muscle Gain</option>
+                            <option value="Endurance">Endurance Training</option>
+                            <option value="Flexibility">Flexibility & Mobility</option>
+                            <option value="General Fitness">General Fitness</option>
+                            <option value="Sports Performance">Sports Performance</option>
+                            <option value="Rehabilitation">Rehabilitation</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+
+                    <!-- Training History -->
+                    <div class="form-group">
+                        <label for="trainingHistory">Training History</label>
+                        <textarea id="trainingHistory" name="trainingHistory" rows="4" placeholder="Previous training experience, achievements, or any relevant fitness background..."></textarea>
+                        <span class="error-message"></span>
+                    </div>
+
+                    <!-- Submit Buttons -->
+                    <div class="form-actions">
+                        <button type="button" id="resetBtn" class="btn-secondary">
+                            🔄 Reset Form
+                        </button>
+                        <button type="submit" class="btn-primary">
+                            ✅ Add Client
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FlexCoach Pro. All rights reserved. | Empowering Fitness Professionals</p>
+        </div>
+    </footer>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>
