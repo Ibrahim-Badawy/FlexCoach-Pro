@@ -222,7 +222,7 @@ location.reload();
 
 This project is deployed on **[Netlify](https://flexcoachapp.netlify.app/)**.
 
-**Live App Link**: https://flexcoachapp.netlify.app/
+**Live App Link**: https://flexcoach.netlify.app/
 
 ## 🧪 Testing
 
